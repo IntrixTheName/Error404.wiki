@@ -11,7 +11,7 @@ Due to time constraints, we were unable to publish our extension onto the Chrome
 3. Extract the .zip file
 	- Extract the contents of the .zip file using your favorite unzipping tool.  The folder should now be available!
 4. Go to Chrome Extensions page
-	- Go to this link in Google Chrome: [chrome://extensions/](chrome://extensions/)
+	- Go to this link in Google Chrome: chrome://extensions/
 5. Enable Developer mode
 	- In the top right of the Extensions page, you should see a switch for "Developer mode".
 	- Turn that on by clicking on it.
