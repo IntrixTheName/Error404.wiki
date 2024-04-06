@@ -20,7 +20,7 @@ We welcome the following types of contributions:
 
 ## Code of Conduct
 
-Please adhere to our [Code of Conduct](https://github.com/IntrixTheName/Error404/blob/main/documentation/CODE_OF_CONDUCT.md) when participating in this project.
+Please adhere to our [Code of Conduct](https://github.com/IntrixTheName/Error404/wiki/Code-of-Conduct) when participating in this project.
 
 ## Licensing
 
