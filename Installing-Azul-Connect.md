@@ -10,6 +10,13 @@ Due to time constraints, we were unable to publish our extension onto the Chrome
 			- The name should be something akin to (like) "Error404-main"
 3. Extract the .zip file
 	- Extract the contents of the .zip file using your favorite unzipping tool.  The folder should now be available!
+	
+	**NOTE:** If you're leaving the default location in when you are extracting, you may accidentally create a folder with the same name, like this:
+	
+	`C:\Users\<Your Username Here>\Downloads\Error404-main\Error404-main` <- That last folder would be the *actual* extracted folder
+	
+	- This may depend on what unzipping tool you use, but make sure for later steps that you use the folder that *actually* gets extracted.
+
 4. Go to Chrome Extensions page
 	- Go to this link in Google Chrome: chrome://extensions/
 5. Enable Developer mode
