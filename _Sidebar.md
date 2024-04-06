@@ -1,0 +1,12 @@
+q
+e
+we
+e
+tr
+yt
+u
+7
+o
+hjm
+b
+vc
