@@ -1,13 +1,15 @@
 # Welcome to the Error404 wiki!
 
-Words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words help me words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words words.
+This wiki page contains information about the project, including installation, usage, and project context. Below are the major sections and a summary of the contained content:
 
-The end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end is not the end.
+**Code of Conduct:** The guiding ethics of the project and more general context about the project as a whole.
 
-Aan de kant, ik kom eraan, ja ik maak je klein. Ik ben een:
-- Sterke man, geef geen kik
-- Brutaal als een hond ben ik
-- Hoog van de toren blazend
-- Altijd maar voort razend
-- Een hogesnelheidsheidstrein deuk niet dat ik stop
-- Een appeltaart met een kersje erop
+**Contact Us:** The contact information of the primary developers.
+
+**Contributing:** The set of guidelines for community additions to the project.
+
+**Installing Azul Connect:** A basic guide for installation of the extension.
+
+**Reporting Bugs:** Guidelines for reporting any bugs to the developers.
+
+**Reporting Security Issues:** Similar to previous section, but for security concerns.
